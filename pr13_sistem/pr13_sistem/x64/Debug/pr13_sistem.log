@@ -1,0 +1,5 @@
+﻿  pr13_sistem.cpp
+D:\СИСТЕМНОЕ\pr13_sistem\pr13_sistem\pr13_sistem.cpp(193,25): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+D:\СИСТЕМНОЕ\pr13_sistem\pr13_sistem\pr13_sistem.cpp(195,24): warning C4244: инициализация: преобразование "float" в "int", возможна потеря данных
+D:\СИСТЕМНОЕ\pr13_sistem\pr13_sistem\pr13_sistem.cpp(228,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  pr13_sistem.vcxproj -> D:\СИСТЕМНОЕ\pr13_sistem\x64\Debug\pr13_sistem.exe
